@@ -1,0 +1,19 @@
+{
+  "name": "tp4-express-sqlite",
+  "version": "1.0.0",
+  "description": "TP4 - Création d'une API RESTful avec Express JS et SQLite3",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "sqlite3": "^5.1.6",
+    "swagger-ui-express": "^5.0.0",
+    "yamljs": "^0.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
